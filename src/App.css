@@ -1,0 +1,57 @@
+/* Add your custom css here */
+/*centers app*/
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url("https://img.freepik.com/free-photo/calculator-money-notepad-orange-background-copy-space_169016-24503.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/*calculator box*/
+.calculator {
+    width: 350px;
+    padding: 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow:
+        0 25px 50px rgba(0,0,0,0.7),
+        0 10px 20px rgba(0,0,0,0.7);
+    background-color: white;
+
+}
+
+.calculator:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/*putting each label on its own line*/
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select, button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+button {
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#output {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
